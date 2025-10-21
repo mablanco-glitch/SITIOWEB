@@ -1,0 +1,88 @@
+<!--
+Autor: Markel Blanco González
+Asignatura: LMSGI
+Unidad: UD02
+Documento de reflexión:
+-->
+<!DOCTYPE html>
+<html lang="es">
+    <!-- Head con elnace a página de estilos y link a tipografías google fonts -->
+    <head>
+        <meta charset="UTF-8">
+        <title>Inicio</title>
+        <link rel="stylesheet" type="text/css" href="css/sitioweb.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <!-- Body ordenado en header, main y footer. Después, en los casos necesarios el main se subdivide en sections -->
+    <body>
+        <header>
+            <a id="up" href="index.html">
+                <img class="titulo" src="SVG/titulo.svg" alt="el rincón de Rosa">
+            </a>
+            <!-- Navegador/Menú de la página -->
+            <nav>
+                <ul>
+                    <li><a href="reseñas.html"><img src="SVG/reseñas.svg" alt="reseñas"></a></li>
+                    <li><a href="noticias.html"><img src="SVG/noticias.svg" alt="reseñas"></a></li>
+                    <li><a href="contacto.html"><img src="SVG/contacto.svg" alt="contacto"></a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <!-- Uso de div como contenedor de varias etiquetas, en algunos casos también class -->
+                <div class="contenedornoticia">
+                    <img src="links/noticia1.jpg">
+                </div>
+                <!-- Uso de article para agrupar otras etiquetas dentro del section y separado del div-->
+                <article class="noticia">
+                    <h2>BOLLO SIN HARINA</h2>
+                    <p>¿Un bizcocho sin harina? Se llama bollo maimón y es un dulce típico de Salamanca
+                    Producto típico de esta provincia y de otras de Castilla y León, este sencillo bizcocho es un protagonista perfecto para desayunos y meriendas en épocas de frío</p>
+                    <a href="https://elpais.com/gastronomia/2025-10-20/un-bizcocho-sin-harina-se-llama-bollo-maimon-y-es-un-dulce-tipico-de-salamanca.html" target="_blank"><button class="button">Leer más</button></a>
+                </article>
+            </section>
+            <section>
+                <div class="contenedornoticia">
+                    <img src="links/noticia2.jpg">
+                </div>
+                <article class="noticia">
+                    <h2>MALAS HIERBAS</h2>
+                    <p>Las 'malas hierbas': islas de biodiversidad urbana que hay que preservar
+                    Las 'malas hierbas': islas de biodiversidad urbana que hay que preservar
+                    Aumenta el número de ciudades que dejan crecer estas plantas para atraer insectos y pájaros</p>
+                    <a href="https://www.elperiodico.com/es/medio-ambiente/20250820/malas-hierbas-islas-biodiversidad-urbana-83807265" target="_blank"><button class="button">Leer más</button></a>
+                </article>
+            </section>
+            <section>
+                <div class="contenedornoticia">
+                <img src="links/noticia3.jpg">
+                </div>
+                <article class="noticia">
+                    <h2>ASALTO AL LOUVRE</h2>
+                    <p>Las claves del asalto al Louvre: siete minutos, un montacargas y huida en moto
+                    Las fuerzas de seguridad buscan a los cuatro encapuchados que perpetraron uno de los robos del siglo a plena luz del día en el museo más visitado del mundo</p>
+                    <a href="https://www.diariovasco.com/culturas/arte/claves-asalto-louvre-siete-minutos-montacargas-huida-20251020140643-ntrc.html" target="_blank"><button class="button">Leer más</button></a>
+                </article>
+            </section>
+            <section>
+                <div class="contenedornoticia">
+                    <img src="links/noticia4.jpg">
+                </div>
+                <article class="noticia">
+                    <h2>LO NUEVO DE LIDDELL</h2>
+                    <p>La soflama de Angélica Liddell contra el lector complaciente
+                    La dramaturga, reciente Premio Nacional, ofrece en su nuevo libro de relatos una exploración de las pulsiones humanas hasta las últimas consecuencias a través de personajes que son auténticas bombas contra la moral burguesa</p>
+                    <a href="https://www.elmundo.es/la-lectura/2025/10/20/68f26d69fc6c83940a8b458c.html" target="_blank"><button class="button">Leer más</button></a>
+                </article>
+            </section>
+        </main>
+        <!-- footer con etiqueta small ya que no es lo prioritario al ver la página. enlaces y marcas de creativo commons.-->
+        <footer>
+            <small><a href="https://creativecommons.org"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Ésta página</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> © 2025 por </font></font><a href="https://creativecommons.org"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Markel Blanco</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> tiene licencia </font></font><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">CC BY-NC-ND 4.0</font></font></a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nd.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></small>
+            <a class="up" href="#up"><img src="links/up.png"></a>
+        </footer>
+    </body>
+</html>

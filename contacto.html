@@ -1,0 +1,65 @@
+<!--
+Autor: Markel Blanco González
+Asignatura: LMSGI
+Unidad: UD02
+Documento de reflexión:
+-->
+<!DOCTYPE html>
+<html lang="es">
+    <!-- Head con elnace a página de estilos y link a tipografías google fonts -->
+    <head>
+        <meta charset="UTF-8">
+        <title>Inicio</title>
+        <link rel="stylesheet" type="text/css" href="css/sitioweb.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <!-- Body ordenado en header, main y footer. Después, en los casos necesarios el main se subdivide en sections -->
+    <body>
+        <header>
+            <a id="up" href="index.html">
+                <img class="titulo" src="SVG/titulo.svg" alt="el rincón de Rosa">
+            </a>
+            <!-- Navegador/Menú de la página -->
+            <nav>
+                <ul>
+                    <li><a href="reseñas.html"><img src="SVG/reseñas.svg" alt="reseñas"></a></li>
+                    <li><a href="noticias.html"><img src="SVG/noticias.svg" alt="reseñas"></a></li>
+                    <li><a href="contacto.html"><img src="SVG/contacto.svg" alt="contacto"></a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <form action="mailto:mablanco@birt.eus" method="post">
+                    <label>Nombre:</label>
+                    <input type="text" name="nombre">
+                    <label>Apellidos:</label>
+                    <input type="text" name="apellidos">
+                    <label>E-mail</label>
+                    <input type="text" name="email">
+                    <label>Motivo:</label>
+                    <select name="motivo">
+                        <option value="null"></option>
+                        <option value="suscripción">Suscripción</option>
+                        <option value="dudas">Dudas</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <label>Mensaje:</label>
+                    <textarea name="mensaje" rows="5" cols="20"></textarea>
+                    <input class="boton" type="submit" value="Enviar" onclick="alert(' ¡Enviado! ')">
+                </form>
+                <div class="textocontacto">
+                    <h1>Contacta</h1>
+                    <p>No dudes en contactar cinmigo. Ya sea para darme ideas, para preguntar dudas sobre la sucripción, sobre una receta... Incluso si tienes una propuesta de colaboración. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, expedita, ab hic distinctio iste unde sapiente architecto nemo atque aliquam eligendi quis dolorem iure libero, omnis blanditiis temporibus minus quo?</p>
+                </div>
+            </section>
+        </main>
+        <!-- footer con etiqueta small ya que no es lo prioritario al ver la página. enlaces y marcas de creativo commons.-->
+        <footer>
+            <small><a href="https://creativecommons.org"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Ésta página</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> © 2025 por </font></font><a href="https://creativecommons.org"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Markel Blanco</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"> tiene licencia </font></font><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">CC BY-NC-ND 4.0</font></font></a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nd.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></small>
+            <a class="up" href="#up"><img src="links/up.png"></a>
+        </footer>
+    </body>
+</html>
